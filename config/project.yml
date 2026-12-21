@@ -1,0 +1,11 @@
+# Edit this file once: the names appear on every page of the web app, in the README and in the report.
+title: "A GIS and ML-Based Land Parcel Valuation System for Decision Support (Silivri, İstanbul)"
+short_title: "Silivri Land Value DSS"
+course: "CME434 Geographic Information Systems, Karabük University"
+supervisor: "Dr. Öğr. Üyesi Sohaib K. M. Abujayyab"
+members:                      # name and student number of every group member (up to 4)
+  - name: "Mohammed Shahrah"
+    student_no: "2110213596"
+github_url: ""                # e.g. https://github.com/<user>/silivri-land-value
+app_url: ""                   # public URL of the hosted app
+zenodo_doi: ""                # e.g. 10.5281/zenodo.1234567

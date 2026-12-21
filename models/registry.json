@@ -1,0 +1,23 @@
+[
+ {
+  "version": 1,
+  "model_name": "Ridge + RF residuals",
+  "params": {
+   "n_estimators": 800,
+   "min_samples_leaf": 2,
+   "max_features": 0.5,
+   "max_depth": 8
+  },
+  "trained_at": "2026-12-21T15:30:38",
+  "n_train": 300,
+  "cv": {
+   "R2": 0.8557522608092857,
+   "RMSE_TL_m2": 2363.7996475784166,
+   "MAE_TL_m2": 1443.1468783763974,
+   "MAPE_pct": 33.18116860598122,
+   "R2_log": 0.7930743340281439,
+   "cv": "nested spatial block CV (5 outer folds, 3 km blocks)"
+  },
+  "note": "baseline model, 300 listings"
+ }
+]

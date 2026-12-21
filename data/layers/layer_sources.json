@@ -1,0 +1,64 @@
+{
+ "dem": {
+  "product": "Copernicus DEM GLO-30 (DSM)",
+  "resolution": "30 m (1 arc-second)",
+  "date": "2011-2015 TanDEM-X acquisitions, release 2021",
+  "source": "AWS Open Data copernicus-dem-30m"
+ },
+ "worldcover": {
+  "product": "ESA WorldCover 10 m 2021 v200",
+  "resolution": "10 m (share per 30 m cell)",
+  "date": "2021",
+  "source": "AWS Open Data esa-worldcover"
+ },
+ "sentinel2_2026": {
+  "product": "Sentinel-2 L2A surface reflectance, median of cloud-masked scenes (SCL)",
+  "resolution": "10-20 m, resampled to 30 m",
+  "dates": [
+   "2026-07-27",
+   "2026-07-20",
+   "2026-09-05",
+   "2026-08-06"
+  ],
+  "scenes": [
+   "S2A_35TNF_20260727_0_L2A",
+   "S2A_35TPF_20260727_1_L2A",
+   "S2B_35TNF_20260720_1_L2A",
+   "S2B_35TPF_20260720_0_L2A",
+   "S2A_35TNF_20260905_0_L2A",
+   "S2A_35TPF_20260905_1_L2A",
+   "S2A_35TNF_20260806_0_L2A",
+   "S2A_35TPF_20260806_1_L2A"
+  ],
+  "source": "Earth Search STAC (AWS Open Data)"
+ },
+ "sentinel2_2018": {
+  "product": "Sentinel-2 L2A, median of cloud-masked scenes (for built-up change)",
+  "resolution": "10-20 m, resampled to 30 m",
+  "dates": [
+   "2018-08-31",
+   "2018-06-12",
+   "2018-07-17",
+   "2018-07-02"
+  ],
+  "scenes": [
+   "S2B_35TNF_20180831_1_L2A",
+   "S2B_35TPF_20180831_1_L2A",
+   "S2B_35TNF_20180612_3_L2A",
+   "S2B_35TPF_20180612_3_L2A",
+   "S2A_35TNF_20180717_1_L2A",
+   "S2A_35TPF_20180717_1_L2A",
+   "S2B_35TNF_20180702_1_L2A",
+   "S2B_35TPF_20180702_1_L2A"
+  ],
+  "source": "Earth Search STAC (AWS Open Data)"
+ },
+ "sentinel2_rgb": {
+  "date": "2026-09-05",
+  "scenes": [
+   "S2A_35TNF_20260905_0_L2A",
+   "S2A_35TPF_20260905_1_L2A"
+  ],
+  "figure": "sentinel2_rgb_2026-09-05.png"
+ }
+}

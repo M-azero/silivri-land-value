@@ -1,0 +1,28 @@
+{
+  "title": "A GIS and ML-Based Land Parcel Valuation System for Decision Support (Silivri, İstanbul)",
+  "upload_type": "software",
+  "description": "<p>GIS and machine-learning land value (TL/m²) estimation for Silivri, İstanbul: 300 land listings, 23 location features (OpenStreetMap, Sentinel-2, Copernicus DEM, ESA WorldCover), spatial autocorrelation analysis, Random Forest, XGBoost, LightGBM, a ridge baseline and ridge + tree hybrids compared with nested spatial block cross-validation (best: Ridge + RF residuals), SHAP, 30 m land value and price index maps, and a Streamlit web GIS decision-support application.</p><p>Course: CME434 Geographic Information Systems, Karabük University.</p><p>Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab</p>",
+  "creators": [
+    {
+      "name": "Shahrah, Mohammed",
+      "affiliation": "Karabük University"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Abujayyab, Sohaib K. M.",
+      "affiliation": "Karabük University",
+      "type": "Supervisor"
+    }
+  ],
+  "keywords": [
+    "land valuation",
+    "GIS",
+    "machine learning",
+    "spatial cross-validation",
+    "SHAP",
+    "Silivri",
+    "decision support system"
+  ],
+  "license": "MIT"
+}

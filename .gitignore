@@ -1,0 +1,20 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+
+# private: listing ids (İlan No), URLs and titles stay in the report appendix, not on GitHub
+data/private/
+
+# re-creatable source downloads (scripts 01-02) and runtime uploads
+data/raw_downloads/
+data/uploads/
+
+# logs
+outputs/*.log
+
+# local tool settings
+.claude/
+.pytest_cache/

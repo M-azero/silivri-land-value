@@ -1,0 +1,8 @@
+Model,R² (default),RMSE TL/m² (default),R² (tuned),RMSE TL/m² (tuned),R² (nested CV),RMSE TL/m² (nested CV),MAE TL/m² (nested CV),MAPE % (nested CV),R² log scale (nested CV)
+Random Forest,0.752,3102.0,0.755,3081.0,0.754,3088.0,1618.0,37.6,0.742
+XGBoost,0.752,3101.0,0.752,3101.0,0.737,3190.0,1675.0,37.8,0.742
+LightGBM,0.742,3160.0,0.755,3080.0,0.702,3397.0,1770.0,38.0,0.733
+Linear (Ridge) baseline,0.854,2381.0,0.854,2381.0,0.854,2381.0,1468.0,35.6,0.775
+Ridge + RF residuals,0.854,2378.0,0.86,2327.0,0.856,2364.0,1443.0,33.2,0.793
+Ridge + XGBoost residuals,0.83,2570.0,0.86,2331.0,0.851,2404.0,1455.0,31.7,0.797
+Ridge + LightGBM residuals,0.846,2440.0,0.86,2328.0,0.838,2506.0,1510.0,33.3,0.785

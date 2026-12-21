@@ -1,0 +1,41 @@
+{
+ "tarla": {
+  "reference_parcel": {
+   "imar_grp": "tarla",
+   "m2": 7200.0,
+   "hisseli": 0,
+   "emsal": null,
+   "gabari_m": null
+  },
+  "median": 1685.267578125,
+  "p5": 961.260986328125,
+  "p95": 4363.04443359375,
+  "cells": 954210
+ },
+ "konut": {
+  "reference_parcel": {
+   "imar_grp": "konut",
+   "m2": 530.0,
+   "hisseli": 0,
+   "emsal": 0.5,
+   "gabari_m": 7.5
+  },
+  "median": 6705.421875,
+  "p5": 3866.933837890625,
+  "p95": 16743.31640625,
+  "cells": 954210
+ },
+ "villa": {
+  "reference_parcel": {
+   "imar_grp": "villa",
+   "m2": 510.0,
+   "hisseli": 0,
+   "emsal": 0.5,
+   "gabari_m": 7.0
+  },
+  "median": 7597.0546875,
+  "p5": 4383.70703125,
+  "p95": 18882.59765625,
+  "cells": 954210
+ }
+}

@@ -1,0 +1,2 @@
+variable,weights,n,morans_I,expected_I,z_score,p_value_perm,permutations,lisa_Not significant,lisa_High-High,lisa_Low-Low,lisa_Low-High,lisa_High-Low
+log(unit_tl_m2),"8 nearest neighbours, row-standardised",300,0.487,-0.0033,19.232,0.001,999,194,49,44,7,6

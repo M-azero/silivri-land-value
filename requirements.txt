@@ -1,0 +1,30 @@
+# Silivri land value DSS (tested with Python 3.14; any Python >= 3.11 with these wheels works)
+# exact pins: the saved models (models/*.joblib) are loaded with these libraries
+scikit-learn==1.10.0
+xgboost==3.4.1
+lightgbm==4.7.0
+joblib==1.6.0
+numpy==2.5.5
+pandas==3.1.2
+# geospatial
+geopandas==1.2.1
+shapely==2.2.0
+pyproj==3.8.0
+pyogrio==0.13.0
+rasterio==1.5.2
+scipy==1.18.1
+# analysis
+shap==0.54.1
+esda==2.10.0
+libpysal==4.15.1
+matplotlib==3.11.2
+tabulate==0.10.0
+PyYAML==6.0.5
+# web app
+streamlit==1.68.0
+folium==1.0.0
+streamlit-folium==0.28.1
+branca==0.8.2
+# only for re-downloading the source layers (scripts 01-02), not used by the app
+requests==2.34.2
+pystac-client==0.9.1
