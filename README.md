@@ -1,11 +1,12 @@
 # A GIS and ML-Based Land Parcel Valuation System for Decision Support (Silivri, İstanbul)
 
-<!-- DOI badge: add the Zenodo DOI to config/project.yml and run scripts/08_update_readme.py -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25493271.svg)](https://doi.org/10.5281/zenodo.25493271)
 
 **Course:** CME434 Geographic Information Systems, Karabük University<br>
 **Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab**<br>
 **Hosted web GIS application:** https://silivri-land-value-yhc3iudzkfvhtifd2jknb6.streamlit.app<br>
-**GitHub repository:** https://github.com/M-azero/silivri-land-value
+**GitHub repository:** https://github.com/M-azero/silivri-land-value<br>
+**Zenodo DOI:** [10.5281/zenodo.25493271](https://doi.org/10.5281/zenodo.25493271)
 
 | Group member | Student number |
 |---|---|
@@ -115,6 +116,6 @@ Full column documentation: [data/data_dictionary.md](data/data_dictionary.md).
 
 ## Citation
 
-A GIS and ML-Based Land Parcel Valuation System for Decision Support (Silivri, İstanbul). Mohammed Shahrah. Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab. CME434 Geographic Information Systems, Karabük University, 2026. 
+A GIS and ML-Based Land Parcel Valuation System for Decision Support (Silivri, İstanbul). Mohammed Shahrah. Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab. CME434 Geographic Information Systems, Karabük University, 2026. DOI: 10.5281/zenodo.25493271
 
 License: MIT (code). Data layers keep the licences of their sources.

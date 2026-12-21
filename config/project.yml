@@ -8,4 +8,4 @@ members:                      # name and student number of every group member (u
     student_no: "2110213596"
 github_url: "https://github.com/M-azero/silivri-land-value"                # e.g. https://github.com/<user>/silivri-land-value
 app_url: "https://silivri-land-value-yhc3iudzkfvhtifd2jknb6.streamlit.app"                   # public URL of the hosted app
-zenodo_doi: ""                # e.g. 10.5281/zenodo.1234567
+zenodo_doi: "10.5281/zenodo.25493271"                # e.g. 10.5281/zenodo.1234567
