@@ -109,7 +109,7 @@ layers, and no external API is called while it runs. The online basemap is an op
   2 June – 20 December 2026). Following the course rules, the repository publishes only the variables the model
   needs (coordinates, price, m², imar, tapu, date). The listing numbers (İlan No) and URLs are in the private report appendix.
 * **OpenStreetMap** (© OpenStreetMap contributors, ODbL), extract of 21 December 2026.
-* **Sentinel-2 L2A** (Copernicus/ESA): summer 2026 median of 4 dates (2026-07-20, 2026-07-27, 2026-08-06, 2026-09-05) and summer 2018 median; recent RGB image 2026-09-05.
+* **Sentinel-2 L2A** (Copernicus/ESA): summer 2026 median of 4 dates (2026-07-20, 2026-07-27, 2026-08-06, 2026-09-05) and summer 2018 median; pipeline RGB image 2026-09-05. Recent RGB image in Google Earth Engine: 2026-12-17 ([outputs/figures/gee_sentinel2_rgb_2026-12-17.png](outputs/figures/gee_sentinel2_rgb_2026-12-17.png), made with `gee/sentinel2_rgb_and_features.js`).
 * **Copernicus DEM GLO-30** (ESA), **ESA WorldCover 2021 v200** (10 m).
 
 Full column documentation: [data/data_dictionary.md](data/data_dictionary.md).

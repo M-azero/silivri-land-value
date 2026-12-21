@@ -30,6 +30,13 @@ shap = pd.read_csv(T / "shap_importance.csv").head(8)
 grid = json.loads((T / "value_grid_summary.json").read_text(encoding="utf-8"))
 _d = pd.to_datetime(pd.read_csv(ROOT / "data" / "regression_dataset.csv", usecols=["ilan_tarihi"])["ilan_tarihi"])
 date_span = f"{_d.min().day} {_d.min():%B} – {_d.max().day} {_d.max():%B %Y}"
+# the dated Sentinel-2 RGB screenshot made in Google Earth Engine (gee/ script), if it has been added
+_gee = sorted((ROOT / "outputs" / "figures").glob("gee_sentinel2_rgb_*.png"))
+gee_rgb = ""
+if _gee:
+    _rel = _gee[-1].relative_to(ROOT).as_posix()
+    gee_rgb = (f" Recent RGB image in Google Earth Engine: {_gee[-1].stem.rsplit('_', 1)[1]} "
+               f"([{_rel}]({_rel}), made with `gee/sentinel2_rgb_and_features.js`).")
 meta = json.loads((ROOT / "data" / "layers" / "layer_sources.json").read_text(encoding="utf-8"))
 s2 = meta["sentinel2_2026"]
 
@@ -125,7 +132,7 @@ layers, and no external API is called while it runs. The online basemap is an op
   {date_span}). Following the course rules, the repository publishes only the variables the model
   needs (coordinates, price, m², imar, tapu, date). The listing numbers (İlan No) and URLs are in the private report appendix.
 * **OpenStreetMap** (© OpenStreetMap contributors, ODbL), extract of 21 December 2026.
-* **Sentinel-2 L2A** (Copernicus/ESA): summer 2026 median of {len(s2['dates'])} dates ({', '.join(sorted(s2['dates']))}) and summer 2018 median; recent RGB image {meta['sentinel2_rgb']['date']}.
+* **Sentinel-2 L2A** (Copernicus/ESA): summer 2026 median of {len(s2['dates'])} dates ({', '.join(sorted(s2['dates']))}) and summer 2018 median; pipeline RGB image {meta['sentinel2_rgb']['date']}.{gee_rgb}
 * **Copernicus DEM GLO-30** (ESA), **ESA WorldCover 2021 v200** (10 m).
 
 Full column documentation: [data/data_dictionary.md](data/data_dictionary.md).
