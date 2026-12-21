@@ -4,7 +4,8 @@
 
 **Course:** CME434 Geographic Information Systems, Karabük University<br>
 **Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab**<br>
-**Hosted web GIS application:** _(add the hosted app URL to config/project.yml)_
+**Hosted web GIS application:** https://silivri-land-value-yhc3iudzkfvhtifd2jknb6.streamlit.app<br>
+**GitHub repository:** https://github.com/M-azero/silivri-land-value
 
 | Group member | Student number |
 |---|---|
