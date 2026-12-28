@@ -11,6 +11,7 @@
 | Group member | Student number |
 |---|---|
 | Mohammed Shahrah | 2110213596 |
+| osamah abdullah omar al-kubati | 2110213617 |
 
 > The values produced by this project are statistical estimates for guidance only. They are **not an official appraisal**.
 
@@ -116,6 +117,6 @@ Full column documentation: [data/data_dictionary.md](data/data_dictionary.md).
 
 ## Citation
 
-A GIS and ML-Based Land Parcel Valuation System for Decision Support (Silivri, İstanbul). Mohammed Shahrah. Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab. CME434 Geographic Information Systems, Karabük University, 2026. DOI: 10.5281/zenodo.25493271
+A GIS and ML-Based Land Parcel Valuation System for Decision Support (Silivri, İstanbul). Mohammed Shahrah, osamah abdullah omar al-kubati. Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab. CME434 Geographic Information Systems, Karabük University, 2026. DOI: 10.5281/zenodo.25493271
 
 License: MIT (code). Data layers keep the licences of their sources.
